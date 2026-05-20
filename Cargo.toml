@@ -1,0 +1,13 @@
+[package]
+name = "byte-freq"
+version = "0.1.0"
+edition = "2021"
+authors = ["Claire B."]
+description = "Byte frequency table and Shannon entropy CLI"
+license = "MIT"
+
+[lib]
+name = "bfreq"
+path = "src/lib.rs"
+
+[dependencies]
